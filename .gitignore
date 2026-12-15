@@ -1,0 +1,17 @@
+# Bases de données et dumps
+*.sqlite*
+*.sql
+
+# Secrets et fichiers de déploiement
+.env*
+**/_DEPLOY/
+
+# Fichiers générés et logs
+**/_SANDBOX/arbo.txt
+*.log
+
+# IDE / OS
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,10 @@
+# /_SANDBOX/.htaccess
+# Outils de développement (arbo, check_db, purge_tokens, create_admin...) :
+# utilisables en ligne de commande uniquement, jamais depuis le navigateur.
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>
